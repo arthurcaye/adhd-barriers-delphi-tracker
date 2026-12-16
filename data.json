@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T06:21:41+00:00",
+ "generated_at": "2026-12-16T17:26:34+00:00",
  "columns": [
   "Clinical practitioners",
   "Academic researchers",
@@ -25,12 +25,12 @@
     "Clinical practitioners": 41,
     "Academic researchers": 24,
     "Policy & system leaders": 3,
-    "Advocacy & lived experience": 53,
+    "Advocacy & lived experience": 54,
     "Equity specialists": 6,
     "Education": 26,
-    "Other": 12
+    "Other": 13
    },
-   "total": 103
+   "total": 104
   },
   {
    "country": "Japan",
@@ -1490,19 +1490,19 @@
   }
  ],
  "totals": {
-  "responses": 1148,
+  "responses": 1149,
   "countries": 113,
   "by_category": {
    "Clinical practitioners": 830,
    "Academic researchers": 444,
    "Policy & system leaders": 78,
-   "Advocacy & lived experience": 380,
+   "Advocacy & lived experience": 381,
    "Equity specialists": 46,
    "Education": 152,
-   "Other": 74
+   "Other": 75
   },
   "by_language": {
-   "ptbr": 141,
+   "ptbr": 142,
    "en": 480,
    "es": 131,
    "fr": 66,
