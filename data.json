@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T03:24:48+00:00",
+ "generated_at": "2026-12-17T10:12:53+00:00",
  "columns": [
   "Clinical practitioners",
   "Academic researchers",
@@ -51,12 +51,12 @@
     "Clinical practitioners": 36,
     "Academic researchers": 32,
     "Policy & system leaders": 3,
-    "Advocacy & lived experience": 22,
+    "Advocacy & lived experience": 23,
     "Equity specialists": 3,
     "Education": 5,
     "Other": 3
    },
-   "total": 58
+   "total": 59
   },
   {
    "country": "Spain",
@@ -1490,20 +1490,20 @@
   }
  ],
  "totals": {
-  "responses": 1149,
+  "responses": 1150,
   "countries": 113,
   "by_category": {
    "Clinical practitioners": 830,
    "Academic researchers": 444,
    "Policy & system leaders": 78,
-   "Advocacy & lived experience": 381,
+   "Advocacy & lived experience": 382,
    "Equity specialists": 46,
    "Education": 152,
    "Other": 75
   },
   "by_language": {
    "ptbr": 142,
-   "en": 480,
+   "en": 481,
    "es": 131,
    "fr": 66,
    "ar": 52,
@@ -1518,7 +1518,7 @@
  },
  "notes": {
   "only_complete": true,
-  "skipped_incomplete": 1140,
+  "skipped_incomplete": 1139,
   "counted_without_submit": 0,
   "skipped_no_country": 9,
   "suppress_cells_below": 0,
