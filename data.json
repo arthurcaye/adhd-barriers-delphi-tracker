@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T23:28:49+00:00",
+ "generated_at": "2026-12-17T03:24:48+00:00",
  "columns": [
   "Clinical practitioners",
   "Academic researchers",
@@ -1518,7 +1518,7 @@
  },
  "notes": {
   "only_complete": true,
-  "skipped_incomplete": 1139,
+  "skipped_incomplete": 1140,
   "counted_without_submit": 0,
   "skipped_no_country": 9,
   "suppress_cells_below": 0,
